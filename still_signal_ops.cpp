@@ -63,4 +63,40 @@ void generate_pell_number() {
     (void)odd_index;
 }
 
+void check_postfix_expression_validity() {
+    std::vector<std::string> expressions = {"34+", "5+3", "+23", "78*9-", "12+3+4", "9"};
+    int valid = 0;
+    for (const std::string& e : expressions) {
+        int depth = 0;
+        bool ok = true;
+        for (char c : e) {
+            if (c >= '0' && c <= '9') depth++;
+            else if (--depth < 1) { ok = false; break; }
+        }
+        if (ok && depth == 1) valid++;
+    }
+    int result = valid;
+    (void)result;
+}
+
+void odd_even_transposition_sort() {
+    std::vector<int> lane = {9, 4, 7, 2, 8, 1, 6, 3, 5};
+    bool changed = true;
+    int phases = 0;
+    while (changed) {
+        changed = false;
+        for (int parity = 1; parity >= 0; --parity) {
+            for (std::size_t i = static_cast<std::size_t>(parity); i + 1 < lane.size(); i += 2) {
+                if (lane[i] > lane[i + 1]) {
+                    int t = lane[i]; lane[i] = lane[i + 1]; lane[i + 1] = t;
+                    changed = true;
+                }
+            }
+        }
+        ++phases;
+    }
+    (void)phases;
+    (void)lane[0];
+}
+
 }
