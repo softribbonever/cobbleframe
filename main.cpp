@@ -1,0 +1,15 @@
+#include "still_signal_ops.h"
+
+extern "C" int radiant_crescent();
+extern "C" void cobalt_crescent();
+extern "C" void swift_thorn();
+
+int main() {
+    still_signal::reverse_each_word_letters();
+    still_signal::count_components_union_find();
+    still_signal::sum_each_matrix_diagonal();
+    still_signal::generate_pell_number();
+    cobalt_crescent();
+    swift_thorn();
+    return radiant_crescent();
+}
