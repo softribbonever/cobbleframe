@@ -10,7 +10,6 @@ namespace still_signal {
     void generate_pell_number();
     void check_postfix_expression_validity();
     void odd_even_transposition_sort();
-    void reverse_each_word_letters();
     void sum_each_matrix_diagonal();
 
 }

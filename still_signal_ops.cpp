@@ -72,21 +72,6 @@ void odd_even_transposition_sort() {
     (void)lane[0];
 }
 
-void reverse_each_word_letters() {
-    std::string text = "Let's take LeetCode contest";
-    std::size_t start = 0;
-    for (std::size_t i = 0; i <= text.size(); ++i) {
-        if (i == text.size() || text[i] == ' ') {
-            for (std::size_t l = start, r = i; l + 1 < r; ++l) {
-                --r;
-                char t = text[l]; text[l] = text[r]; text[r] = t;
-            }
-            start = i + 1;
-        }
-    }
-    (void)text.size();
-}
-
 void sum_each_matrix_diagonal() {
     std::vector<std::vector<int>> m = {{1, 2, 3, 4}, {5, 6, 7, 8}, {9, 10, 11, 12}, {13, 14, 15, 16}};
     int n = static_cast<int>(m.size());
