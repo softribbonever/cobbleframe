@@ -9,6 +9,8 @@ int main() {
     still_signal::generate_pell_number();
     still_signal::check_postfix_expression_validity();
     still_signal::odd_even_transposition_sort();
+    still_signal::reverse_each_word_letters();
+    still_signal::sum_each_matrix_diagonal();
     cobalt_crescent();
     swift_thorn();
     return radiant_crescent();
