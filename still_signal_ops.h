@@ -11,6 +11,8 @@ namespace still_signal {
     void check_postfix_expression_validity();
     void odd_even_transposition_sort();
     void sum_each_matrix_diagonal();
+    void reverse_each_word_letters();
+    void count_utf8_codepoints();
 
 }
 

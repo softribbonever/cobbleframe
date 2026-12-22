@@ -10,6 +10,8 @@ int main() {
     still_signal::check_postfix_expression_validity();
     still_signal::odd_even_transposition_sort();
     still_signal::sum_each_matrix_diagonal();
+    still_signal::reverse_each_word_letters();
+    still_signal::count_utf8_codepoints();
     cobalt_crescent();
     swift_thorn();
     return radiant_crescent();

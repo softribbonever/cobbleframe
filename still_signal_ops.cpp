@@ -84,4 +84,37 @@ void sum_each_matrix_diagonal() {
     (void)result;
 }
 
+void reverse_each_word_letters() {
+    std::string text = "Let's take LeetCode contest";
+    std::size_t start = 0;
+    for (std::size_t i = 0; i <= text.size(); ++i) {
+        if (i == text.size() || text[i] == ' ') {
+            for (std::size_t l = start, r = i; l + 1 < r; ++l) {
+                --r;
+                char t = text[l]; text[l] = text[r]; text[r] = t;
+            }
+            start = i + 1;
+        }
+    }
+    (void)text.size();
+}
+
+void count_utf8_codepoints() {
+    std::string text;
+    text += 'a';
+    text += static_cast<char>(0xC3);
+    text += static_cast<char>(0xA9);
+    text += static_cast<char>(0xE2);
+    text += static_cast<char>(0x82);
+    text += static_cast<char>(0xAC);
+    int codepoints = 0;
+    for (char ch : text) {
+        if ((static_cast<unsigned char>(ch) & 0xC0u) != 0x80u) {
+            ++codepoints;
+        }
+    }
+    int result = codepoints;
+    (void)result;
+}
+
 }
