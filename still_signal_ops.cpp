@@ -155,4 +155,39 @@ void flood_fill_region_area() {
     (void)result;
 }
 
+void simulate_token_bucket() {
+    const int capacity = 5;
+    const int refill_rate = 2;
+    std::vector<int> arrivals_per_tick = {3, 1, 4, 0, 2, 5, 1, 0, 3};
+    int tokens = capacity;
+    int allowed = 0, dropped = 0;
+    for (int arrivals : arrivals_per_tick) {
+        for (int p = 0; p < arrivals; ++p) {
+            if (tokens > 0) { tokens--; allowed++; }
+            else dropped++;
+        }
+        tokens += refill_rate;
+        if (tokens > capacity) tokens = capacity;
+    }
+    int result = allowed * 100 + dropped;
+    (void)result;
+}
+
+void count_linear_congruence_solutions() {
+    int a = 6, b = 9, m = 15;
+    int g = 0;
+    {
+        int x = a, y = m;
+        while (y != 0) { int t = x % y; x = y; y = t; }
+        g = x;
+    }
+    int solutions = 0;
+    if (b % g == 0) {
+        for (int x = 0; x < m; ++x) solutions += (a * x % m == b % m);
+    }
+    bool matches = (solutions == g || (g != 0 && b % g != 0 && solutions == 0));
+    (void)solutions;
+    (void)matches;
+}
+
 }

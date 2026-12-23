@@ -15,6 +15,8 @@ namespace still_signal {
     void count_utf8_codepoints();
     void compute_sjf_waiting_order();
     void flood_fill_region_area();
+    void simulate_token_bucket();
+    void count_linear_congruence_solutions();
 
 }
 
