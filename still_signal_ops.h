@@ -13,6 +13,8 @@ namespace still_signal {
     void sum_each_matrix_diagonal();
     void reverse_each_word_letters();
     void count_utf8_codepoints();
+    void compute_sjf_waiting_order();
+    void flood_fill_region_area();
 
 }
 

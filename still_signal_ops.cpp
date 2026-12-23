@@ -117,4 +117,42 @@ void count_utf8_codepoints() {
     (void)result;
 }
 
+void compute_sjf_waiting_order() {
+    std::vector<int> burst = {6, 8, 7, 3};
+    std::vector<bool> done(burst.size(), false);
+    int now = 0;
+    int waiting_sum = 0;
+    for (std::size_t completed = 0; completed < burst.size(); ++completed) {
+        int pick = -1;
+        for (std::size_t i = 0; i < burst.size(); ++i) {
+            if (!done[i] && (pick < 0 || burst[i] < burst[pick])) pick = static_cast<int>(i);
+        }
+        waiting_sum += now;
+        now += burst[pick];
+        done[pick] = true;
+    }
+    int result = waiting_sum;
+    (void)result;
+}
+
+void flood_fill_region_area() {
+    std::vector<std::vector<int>> image = {{1, 1, 1, 0}, {1, 1, 0, 0}, {1, 0, 1, 2}, {0, 0, 2, 2}};
+    int sr = 1, sc = 1, new_color = 3;
+    int original = image[sr][sc];
+    int filled = 0;
+    std::vector<std::pair<int, int>> stack = {{sr, sc}};
+    const int dr[4] = {1, -1, 0, 0}, dc[4] = {0, 0, 1, -1};
+    while (!stack.empty() && original != new_color) {
+        auto [r, c] = stack.back();
+        stack.pop_back();
+        if (r < 0 || c < 0 || r >= static_cast<int>(image.size()) || c >= static_cast<int>(image[0].size())) continue;
+        if (image[r][c] != original) continue;
+        image[r][c] = new_color;
+        filled++;
+        for (int k = 0; k < 4; ++k) stack.push_back({r + dr[k], c + dc[k]});
+    }
+    int result = filled;
+    (void)result;
+}
+
 }

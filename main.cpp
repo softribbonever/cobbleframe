@@ -12,6 +12,8 @@ int main() {
     still_signal::sum_each_matrix_diagonal();
     still_signal::reverse_each_word_letters();
     still_signal::count_utf8_codepoints();
+    still_signal::compute_sjf_waiting_order();
+    still_signal::flood_fill_region_area();
     cobalt_crescent();
     swift_thorn();
     return radiant_crescent();
