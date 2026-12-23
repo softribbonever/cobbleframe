@@ -11,14 +11,12 @@ namespace still_signal {
     void check_postfix_expression_validity();
     void odd_even_transposition_sort();
     void sum_each_matrix_diagonal();
-    void reverse_each_word_letters();
     void count_utf8_codepoints();
     void compute_sjf_waiting_order();
     void flood_fill_region_area();
     void simulate_token_bucket();
     void count_linear_congruence_solutions();
     void mod_cycle();
-    void count_multiples();
 
 }
 
