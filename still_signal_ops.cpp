@@ -190,4 +190,18 @@ void count_linear_congruence_solutions() {
     (void)matches;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
 }

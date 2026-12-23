@@ -16,6 +16,8 @@ int main() {
     still_signal::flood_fill_region_area();
     still_signal::simulate_token_bucket();
     still_signal::count_linear_congruence_solutions();
+    still_signal::mod_cycle();
+    still_signal::count_multiples();
     cobalt_crescent();
     swift_thorn();
     return radiant_crescent();

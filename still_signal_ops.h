@@ -17,6 +17,8 @@ namespace still_signal {
     void flood_fill_region_area();
     void simulate_token_bucket();
     void count_linear_congruence_solutions();
+    void mod_cycle();
+    void count_multiples();
 
 }
 
