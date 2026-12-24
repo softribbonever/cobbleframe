@@ -17,8 +17,6 @@ namespace still_signal {
     void simulate_token_bucket();
     void count_linear_congruence_solutions();
     void mod_cycle();
-    void reverse_each_word_letters();
-    void count_multiples();
 
 }
 
